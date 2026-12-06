@@ -15,7 +15,7 @@ The weight files are too large to include (366 MB for the military system, 712 M
 | `cls_vitb336_v3other_best.pt` | Civil namer 1: DINOv2 ViT-B/14, 11 families plus "other" | 346 MB | `117680445aef4e39a6c784e038333f040793817753a7644a55e679119d944c21` |
 | `cls_vitb336_v4aug_final.pt` | Civil namer 2: same architecture, stronger augmentation | 346 MB | `556bac2f59e232f65ad9616cb492abbe8788dc5c5c67e1dc3fc6062f87a6ca08` |
 
-**Download:** the model files are shared by the team with the submission. The checksums above identify the exact files.
+**Download:** https://huggingface.co/Fahilaly/ML-Aircraft-Identification (folders `military/` and `civil/`). The checksums above identify the exact files.
 
 The military hashes are recorded in `results/test/frozen.json`, written before the test set was scored. The civil hashes are in `results/civilian/final_config.json`.
 

@@ -20,7 +20,7 @@ A two-stage system: a YOLO11s **finder** locates aircraft, and a DINOv2 ViT-B/14
 - Dataset (original page): https://www.kaggle.com/datasets/a2015003713/militaryaircraftdetectiondataset
 - Dataset (copy we downloaded): https://huggingface.co/datasets/a2015003713/military-aircraft-detection-dataset
 - Source code: https://github.com/fahilaly/ML-Aircraft-Identification
-- Trained models: see `MODEL.md`
+- Trained models: https://huggingface.co/Fahilaly/ML-Aircraft-Identification (details in `MODEL.md`)
 
 ## What is in this folder
 
