@@ -28,6 +28,7 @@ A two-stage system: a YOLO11s **finder** locates aircraft, and a DINOv2 ViT-B/14
 |---|---|
 | Final report (D7) | `AI4201_Project_Report.pdf` |
 | Project proposal (D1) | `AI4201_Project_Proposal.pdf` |
+| Demo app (choose a photo, see the result) | `demo/` |
 | Source code | `code/` |
 | Dataset link, dataset card and preparation steps (D2) | `DATA.md` |
 | Saved models and how to get them | `MODEL.md` |
@@ -48,6 +49,17 @@ Presentation slides are submitted separately.
    - `train_cls.py` and `train_namer.py`: `REPO` (DINOv2 clone) and `WEIGHTS` (the `.pth` file).
    - The GPU lock file path `D:/ML-UQU/gpu80/gpu.lock` in the training and evaluation scripts (any writable path).
 6. Get the dataset and the models as described in `DATA.md` and `MODEL.md`.
+
+## Try the demo
+
+The quickest way to see the system work is the demo app in `demo/`. It needs only the packages in `requirements.txt`: it downloads the trained models by itself on the first run.
+
+```
+cd demo
+python aircraft_identifier.py
+```
+
+Pick the military or civil mode, choose any aircraft photo, and the app shows a box, a type and a confidence for each aircraft. Details: `demo/README.md`.
 
 ## Run inference with the saved models
 
