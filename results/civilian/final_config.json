@@ -1,0 +1,26 @@
+{
+ "finder": "runs/det_s960_v2/weights/best.pt",
+ "imgsz": 960,
+ "nms_iou": 0.6,
+ "max_det": 50,
+ "classifiers": [
+  "runs/cls_vitb336_v3other/best.pt",
+  "runs/cls_vitb336_v4aug/final.pt"
+ ],
+ "margins": [
+  0,
+  0.06,
+  0.15
+ ],
+ "hflip": true,
+ "size": 336,
+ "det_min": 0.15,
+ "cls_min": 0.0,
+ "reject": "other",
+ "selection": "most correct on development at precision>=0.80 among six variants in ana_v4.py, three-model variant dropped as +2 only",
+ "sha256": {
+  "runs/det_s960_v2/weights/best.pt": "6907b14cb1501d249d29a0df7a65d2f7935f616d428223cff5c2d5035127b114",
+  "runs/cls_vitb336_v3other/best.pt": "117680445aef4e39a6c784e038333f040793817753a7644a55e679119d944c21",
+  "runs/cls_vitb336_v4aug/final.pt": "556bac2f59e232f65ad9616cb492abbe8788dc5c5c67e1dc3fc6062f87a6ca08"
+ }
+}

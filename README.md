@@ -1,4 +1,4 @@
-# AI4201 Group Project: Military Aircraft Detection and Type Identification (Track B)
+# AI4201 Group Project: Detection and Type Identification of Military and Civil Aircraft (Track B)
 
 A two-stage system: a YOLO11s **finder** locates aircraft, and a DINOv2 ViT-B/14 **namer** names each one (103 military types and 11 civilian airliner families).
 
@@ -6,6 +6,12 @@ A two-stage system: a YOLO11s **finder** locates aircraft, and a DINOv2 ViT-B/14
 |---|---|---|---|
 | Baseline: single-stage YOLO11s | 57.6% | 61.7% | 56.6% |
 | **Two-stage system (this project)** | **90.1%** | **91.3%** | **90.7%** |
+
+| Civil airliners in the test set (166 aircraft, 11 families) | Identified | Precision |
+|---|---|---|
+| Baseline: single-stage YOLO11s | 29.5% | 31.8% |
+| Two-stage military model above, same weights | 80.1% | 82.1% |
+| **Dedicated civil pipeline** | **86.1%** | **80.3%** |
 
 "Identified" means the type is correct and the box overlaps the labelled box with IoU of at least 0.50.
 
@@ -74,6 +80,19 @@ Run from the working folder, in this order. All randomness uses seed 42.
 `run_all.ps1` runs steps 3 to 8 unattended on Windows and resumes after an interruption. Both training scripts save progress and continue from the last save point when restarted. `mil_final_test.py` writes the frozen settings and weight hashes first and refuses to run a second time.
 
 Approximate time on our GPU: baseline over 6 hours, finder 4 hours, namer 15 to 33 hours, validation and test scoring about 15 minutes each.
+
+## Civil aviation pipeline
+
+The dedicated civil pipeline uses the same find-then-name design with its own finder and two namers (11 airliner families plus an "other" class). Its code is in `code/civilian/` and its frozen settings and results are in `results/civilian/`.
+
+| Step | Script |
+|---|---|
+| Build finder and namer data | `prep_det.py`, `prep_cls.py`, `prep_fgvc.py`, `prep_other.py` |
+| Train the finder and the namers | `train_det_win.py`, `train_cls_aug.py` |
+| Choose settings on validation | `eval_dev.py`, `ana_v4.py` |
+| Frozen evaluation | `final_eval.py` (settings in `results/civilian/final_config.json`) |
+
+`mil_app.py` offers both modes in one window: military aircraft and civil aviation.
 
 ## Notes
 
