@@ -1,0 +1,11 @@
+0
+300
+600
+900
+1200
+1500
+main (det .15, cls .2) {'all': {'correct': 2593, 'annotated': 2879, 'emitted': 2839, 'located': 2637, 'recall': 0.9007, 'precision': 0.9133}, 'no_near_twin': {'correct': 2302, 'annotated': 2580, 'emitted': 2543, 'located': 2345, 'recall': 0.8922, 'precision': 0.9052}}
+high precision (det .40, cls .2) {'all': {'correct': 2532, 'annotated': 2879, 'emitted': 2662, 'located': 2572, 'recall': 0.8795, 'precision': 0.9512}, 'no_near_twin': {'correct': 2241, 'annotated': 2580, 'emitted': 2369, 'located': 2280, 'recall': 0.8686, 'precision': 0.946}}
+max recall (det .05, cls 0) {'all': {'correct': 2648, 'annotated': 2879, 'emitted': 3599, 'located': 2728, 'recall': 0.9198, 'precision': 0.7358}, 'no_near_twin': {'correct': 2356, 'annotated': 2580, 'emitted': 3286, 'located': 2433, 'recall': 0.9132, 'precision': 0.717}}
+baseline cutoff 0.3 {'all': {'correct': 1659, 'annotated': 2879, 'emitted': 2690, 'located': 2222, 'recall': 0.5762, 'precision': 0.6167}, 'no_near_twin': {'correct': 1446, 'annotated': 2580, 'emitted': 2364, 'located': 1948, 'recall': 0.5605, 'precision': 0.6117}}
+baseline cutoff 0.5 {'all': {'correct': 1465, 'annotated': 2879, 'emitted': 1930, 'located': 1774, 'recall': 0.5089, 'precision': 0.7591}, 'no_near_twin': {'correct': 1267, 'annotated': 2580, 'emitted': 1681, 'located': 1538, 'recall': 0.4911, 'precision': 0.7537}}

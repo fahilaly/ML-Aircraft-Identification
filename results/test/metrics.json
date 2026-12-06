@@ -1,0 +1,1128 @@
+{
+ "test": {
+  "two_stage": {
+   "main (det .15, cls .2)": {
+    "all": {
+     "military": {
+      "correct": 2593,
+      "annotated": 2879,
+      "emitted": 2839,
+      "located": 2637,
+      "recall": 0.9007,
+      "precision": 0.9133
+     },
+     "civilian": {
+      "correct": 133,
+      "annotated": 166,
+      "emitted": 162,
+      "located": 152,
+      "recall": 0.8012,
+      "precision": 0.821
+     }
+    },
+    "no_near_twin": {
+     "military": {
+      "correct": 2302,
+      "annotated": 2580,
+      "emitted": 2543,
+      "located": 2345,
+      "recall": 0.8922,
+      "precision": 0.9052
+     },
+     "civilian": {
+      "correct": 122,
+      "annotated": 151,
+      "emitted": 149,
+      "located": 139,
+      "recall": 0.8079,
+      "precision": 0.8188
+     }
+    }
+   },
+   "high precision (det .40, cls .2)": {
+    "all": {
+     "military": {
+      "correct": 2532,
+      "annotated": 2879,
+      "emitted": 2662,
+      "located": 2572,
+      "recall": 0.8795,
+      "precision": 0.9512
+     },
+     "civilian": {
+      "correct": 132,
+      "annotated": 166,
+      "emitted": 154,
+      "located": 150,
+      "recall": 0.7952,
+      "precision": 0.8571
+     }
+    },
+    "no_near_twin": {
+     "military": {
+      "correct": 2241,
+      "annotated": 2580,
+      "emitted": 2369,
+      "located": 2280,
+      "recall": 0.8686,
+      "precision": 0.946
+     },
+     "civilian": {
+      "correct": 121,
+      "annotated": 151,
+      "emitted": 141,
+      "located": 137,
+      "recall": 0.8013,
+      "precision": 0.8582
+     }
+    }
+   },
+   "max recall (det .05, cls 0)": {
+    "all": {
+     "military": {
+      "correct": 2648,
+      "annotated": 2879,
+      "emitted": 3599,
+      "located": 2728,
+      "recall": 0.9198,
+      "precision": 0.7358
+     },
+     "civilian": {
+      "correct": 135,
+      "annotated": 166,
+      "emitted": 195,
+      "located": 159,
+      "recall": 0.8133,
+      "precision": 0.6923
+     }
+    },
+    "no_near_twin": {
+     "military": {
+      "correct": 2356,
+      "annotated": 2580,
+      "emitted": 3286,
+      "located": 2433,
+      "recall": 0.9132,
+      "precision": 0.717
+     },
+     "civilian": {
+      "correct": 123,
+      "annotated": 151,
+      "emitted": 177,
+      "located": 145,
+      "recall": 0.8146,
+      "precision": 0.6949
+     }
+    }
+   }
+  },
+  "baseline": {
+   "cutoff 0.3": {
+    "all": {
+     "military": {
+      "correct": 1659,
+      "annotated": 2879,
+      "emitted": 2690,
+      "located": 2222,
+      "recall": 0.5762,
+      "precision": 0.6167
+     },
+     "civilian": {
+      "correct": 49,
+      "annotated": 166,
+      "emitted": 154,
+      "located": 116,
+      "recall": 0.2952,
+      "precision": 0.3182
+     }
+    },
+    "no_near_twin": {
+     "military": {
+      "correct": 1446,
+      "annotated": 2580,
+      "emitted": 2364,
+      "located": 1948,
+      "recall": 0.5605,
+      "precision": 0.6117
+     },
+     "civilian": {
+      "correct": 43,
+      "annotated": 151,
+      "emitted": 140,
+      "located": 105,
+      "recall": 0.2848,
+      "precision": 0.3071
+     }
+    }
+   },
+   "cutoff 0.5": {
+    "all": {
+     "military": {
+      "correct": 1465,
+      "annotated": 2879,
+      "emitted": 1930,
+      "located": 1774,
+      "recall": 0.5089,
+      "precision": 0.7591
+     },
+     "civilian": {
+      "correct": 29,
+      "annotated": 166,
+      "emitted": 70,
+      "located": 64,
+      "recall": 0.1747,
+      "precision": 0.4143
+     }
+    },
+    "no_near_twin": {
+     "military": {
+      "correct": 1267,
+      "annotated": 2580,
+      "emitted": 1681,
+      "located": 1538,
+      "recall": 0.4911,
+      "precision": 0.7537
+     },
+     "civilian": {
+      "correct": 24,
+      "annotated": 151,
+      "emitted": 61,
+      "located": 55,
+      "recall": 0.1589,
+      "precision": 0.3934
+     }
+    }
+   }
+  },
+  "n_images": {
+   "all": 1694,
+   "no_near_twin": 1562
+  },
+  "two_stage_map": {
+   "classes": 101,
+   "mAP50": 0.9072,
+   "mAP50_95": 0.7789
+  },
+  "baseline_map": {
+   "classes": 101,
+   "mAP50": 0.5664,
+   "mAP50_95": 0.4979
+  }
+ },
+ "val": {
+  "two_stage": {
+   "one crop margin (6%)": {
+    "correct": 7142,
+    "annotated": 7848,
+    "emitted": 7828,
+    "located": 7248,
+    "recall": 0.91,
+    "precision": 0.9124
+   },
+   "three crop margins (0, 6%, 15%)": {
+    "correct": 7157,
+    "annotated": 7848,
+    "emitted": 7836,
+    "located": 7261,
+    "recall": 0.912,
+    "precision": 0.9133
+   },
+   "three margins, no namer cutoff": {
+    "correct": 7210,
+    "annotated": 7848,
+    "emitted": 8376,
+    "located": 7386,
+    "recall": 0.9187,
+    "precision": 0.8608
+   },
+   "three margins, det .40": {
+    "correct": 7009,
+    "annotated": 7848,
+    "emitted": 7288,
+    "located": 7099,
+    "recall": 0.8931,
+    "precision": 0.9617
+   }
+  },
+  "baseline": {
+   "0.05": {
+    "correct": 5347,
+    "annotated": 7848,
+    "emitted": 13721,
+    "located": 7274,
+    "recall": 0.6813,
+    "precision": 0.3897
+   },
+   "0.1": {
+    "correct": 5177,
+    "annotated": 7848,
+    "emitted": 11468,
+    "located": 7070,
+    "recall": 0.6597,
+    "precision": 0.4514
+   },
+   "0.15": {
+    "correct": 5010,
+    "annotated": 7848,
+    "emitted": 9965,
+    "located": 6829,
+    "recall": 0.6384,
+    "precision": 0.5028
+   },
+   "0.2": {
+    "correct": 4862,
+    "annotated": 7848,
+    "emitted": 8895,
+    "located": 6573,
+    "recall": 0.6195,
+    "precision": 0.5466
+   },
+   "0.25": {
+    "correct": 4697,
+    "annotated": 7848,
+    "emitted": 8004,
+    "located": 6281,
+    "recall": 0.5985,
+    "precision": 0.5868
+   },
+   "0.3": {
+    "correct": 4556,
+    "annotated": 7848,
+    "emitted": 7259,
+    "located": 5988,
+    "recall": 0.5805,
+    "precision": 0.6276
+   },
+   "0.4": {
+    "correct": 4227,
+    "annotated": 7848,
+    "emitted": 6079,
+    "located": 5390,
+    "recall": 0.5386,
+    "precision": 0.6953
+   },
+   "0.5": {
+    "correct": 3920,
+    "annotated": 7848,
+    "emitted": 5149,
+    "located": 4817,
+    "recall": 0.4995,
+    "precision": 0.7613
+   }
+  },
+  "two_stage_map": {
+   "classes": 103,
+   "mAP50": 0.9089,
+   "mAP50_95": 0.775
+  },
+  "baseline_map": {
+   "classes": 103,
+   "mAP50": 0.5479,
+   "mAP50_95": 0.4907
+  }
+ },
+ "namer_history": [
+  {
+   "epoch": 1,
+   "loss": 2.6153353119035505,
+   "val_acc": 0.7587468028068542,
+   "sec": 4512.7866542339325
+  },
+  {
+   "epoch": 2,
+   "loss": 1.5939138170233969,
+   "val_acc": 0.8521272540092468,
+   "sec": 9989.310544729233
+  },
+  {
+   "epoch": 3,
+   "loss": 1.3704304225938313,
+   "val_acc": 0.8868706822395325,
+   "sec": 9948.189195156097
+  },
+  {
+   "epoch": 4,
+   "loss": 1.250033864952385,
+   "val_acc": 0.9197854399681091,
+   "sec": 10414.109478235245
+  },
+  {
+   "epoch": 5,
+   "loss": 1.1579328627263143,
+   "val_acc": 0.9302694201469421,
+   "sec": 9978.791419506073
+  },
+  {
+   "epoch": 6,
+   "loss": 1.093718423657445,
+   "val_acc": 0.9402657747268677,
+   "sec": 10223.020222187042
+  },
+  {
+   "epoch": 7,
+   "loss": 1.0314114753689085,
+   "val_acc": 0.9457515478134155,
+   "sec": 10421.922325134277
+  },
+  {
+   "epoch": 8,
+   "loss": 0.9825362913288807,
+   "val_acc": 0.9558697938919067,
+   "sec": 10886.531003952026
+  },
+  {
+   "epoch": 9,
+   "loss": 0.9425016084235194,
+   "val_acc": 0.9594051241874695,
+   "sec": 11028.769603967667
+  },
+  {
+   "epoch": 10,
+   "loss": 0.9182522431580735,
+   "val_acc": 0.9622089266777039,
+   "sec": 11470.43562746048
+  },
+  {
+   "epoch": 11,
+   "loss": 0.9068767862399882,
+   "val_acc": 0.9634280204772949,
+   "sec": 11108.566942691803
+  },
+  {
+   "epoch": 12,
+   "loss": 0.9006262995498173,
+   "val_acc": 0.9642813801765442,
+   "sec": 10364.734541654587
+  }
+ ],
+ "finder_history": [
+  {
+   "epoch": 1.0,
+   "time": 2086.86,
+   "train/box_loss": 0.65678,
+   "train/cls_loss": 1.06594,
+   "train/dfl_loss": 1.10983,
+   "metrics/precision(B)": 0.95066,
+   "metrics/recall(B)": 0.89922,
+   "metrics/mAP50(B)": 0.95552,
+   "metrics/mAP50-95(B)": 0.78934,
+   "val/box_loss": 0.60175,
+   "val/cls_loss": 0.4765,
+   "val/dfl_loss": 1.0453,
+   "lr/pg0": 0.000199913,
+   "lr/pg1": 0.000199913,
+   "lr/pg2": 0.0002
+  },
+  {
+   "epoch": 2.0,
+   "time": 3212.36,
+   "train/box_loss": 0.63669,
+   "train/cls_loss": 0.55986,
+   "train/dfl_loss": 1.07573,
+   "metrics/precision(B)": 0.95054,
+   "metrics/recall(B)": 0.90875,
+   "metrics/mAP50(B)": 0.95878,
+   "metrics/mAP50-95(B)": 0.80544,
+   "val/box_loss": 0.58347,
+   "val/cls_loss": 0.44254,
+   "val/dfl_loss": 1.01936,
+   "lr/pg0": 0.000196763,
+   "lr/pg1": 0.000196763,
+   "lr/pg2": 0.000196763
+  },
+  {
+   "epoch": 3.0,
+   "time": 4327.05,
+   "train/box_loss": 0.62756,
+   "train/cls_loss": 0.53384,
+   "train/dfl_loss": 1.06675,
+   "metrics/precision(B)": 0.96069,
+   "metrics/recall(B)": 0.90507,
+   "metrics/mAP50(B)": 0.96025,
+   "metrics/mAP50-95(B)": 0.81111,
+   "val/box_loss": 0.57508,
+   "val/cls_loss": 0.42576,
+   "val/dfl_loss": 1.01207,
+   "lr/pg0": 0.000187272,
+   "lr/pg1": 0.000187272,
+   "lr/pg2": 0.000187272
+  },
+  {
+   "epoch": 4.0,
+   "time": 5451.64,
+   "train/box_loss": 0.61843,
+   "train/cls_loss": 0.5254,
+   "train/dfl_loss": 1.06567,
+   "metrics/precision(B)": 0.9551,
+   "metrics/recall(B)": 0.91007,
+   "metrics/mAP50(B)": 0.95934,
+   "metrics/mAP50-95(B)": 0.81388,
+   "val/box_loss": 0.5677,
+   "val/cls_loss": 0.41699,
+   "val/dfl_loss": 1.00562,
+   "lr/pg0": 0.000172175,
+   "lr/pg1": 0.000172175,
+   "lr/pg2": 0.000172175
+  },
+  {
+   "epoch": 5.0,
+   "time": 6572.55,
+   "train/box_loss": 0.6098,
+   "train/cls_loss": 0.51803,
+   "train/dfl_loss": 1.06239,
+   "metrics/precision(B)": 0.96173,
+   "metrics/recall(B)": 0.90655,
+   "metrics/mAP50(B)": 0.96124,
+   "metrics/mAP50-95(B)": 0.81909,
+   "val/box_loss": 0.55689,
+   "val/cls_loss": 0.41079,
+   "val/dfl_loss": 0.99596,
+   "lr/pg0": 0.0001525,
+   "lr/pg1": 0.0001525,
+   "lr/pg2": 0.0001525
+  },
+  {
+   "epoch": 6.0,
+   "time": 7702.84,
+   "train/box_loss": 0.60533,
+   "train/cls_loss": 0.50787,
+   "train/dfl_loss": 1.0547,
+   "metrics/precision(B)": 0.9627,
+   "metrics/recall(B)": 0.90909,
+   "metrics/mAP50(B)": 0.96241,
+   "metrics/mAP50-95(B)": 0.82389,
+   "val/box_loss": 0.55201,
+   "val/cls_loss": 0.40403,
+   "val/dfl_loss": 0.99372,
+   "lr/pg0": 0.000129588,
+   "lr/pg1": 0.000129588,
+   "lr/pg2": 0.000129588
+  },
+  {
+   "epoch": 7.0,
+   "time": 8826.11,
+   "train/box_loss": 0.59751,
+   "train/cls_loss": 0.49647,
+   "train/dfl_loss": 1.04839,
+   "metrics/precision(B)": 0.95868,
+   "metrics/recall(B)": 0.91847,
+   "metrics/mAP50(B)": 0.96367,
+   "metrics/mAP50-95(B)": 0.82611,
+   "val/box_loss": 0.54651,
+   "val/cls_loss": 0.40003,
+   "val/dfl_loss": 0.98878,
+   "lr/pg0": 0.000105,
+   "lr/pg1": 0.000105,
+   "lr/pg2": 0.000105
+  },
+  {
+   "epoch": 8.0,
+   "time": 9974.49,
+   "train/box_loss": 0.59109,
+   "train/cls_loss": 0.49141,
+   "train/dfl_loss": 1.04344,
+   "metrics/precision(B)": 0.96521,
+   "metrics/recall(B)": 0.91298,
+   "metrics/mAP50(B)": 0.96337,
+   "metrics/mAP50-95(B)": 0.82765,
+   "val/box_loss": 0.54121,
+   "val/cls_loss": 0.39044,
+   "val/dfl_loss": 0.98646,
+   "lr/pg0": 8.04122e-05,
+   "lr/pg1": 8.04122e-05,
+   "lr/pg2": 8.04122e-05
+  },
+  {
+   "epoch": 9.0,
+   "time": 11113.0,
+   "train/box_loss": 0.58646,
+   "train/cls_loss": 0.48802,
+   "train/dfl_loss": 1.04302,
+   "metrics/precision(B)": 0.9659,
+   "metrics/recall(B)": 0.91126,
+   "metrics/mAP50(B)": 0.96396,
+   "metrics/mAP50-95(B)": 0.82901,
+   "val/box_loss": 0.54127,
+   "val/cls_loss": 0.39051,
+   "val/dfl_loss": 0.98665,
+   "lr/pg0": 5.75e-05,
+   "lr/pg1": 5.75e-05,
+   "lr/pg2": 5.75e-05
+  },
+  {
+   "epoch": 10.0,
+   "time": 12269.6,
+   "train/box_loss": 0.52644,
+   "train/cls_loss": 0.38722,
+   "train/dfl_loss": 0.99065,
+   "metrics/precision(B)": 0.96735,
+   "metrics/recall(B)": 0.90873,
+   "metrics/mAP50(B)": 0.96274,
+   "metrics/mAP50-95(B)": 0.82581,
+   "val/box_loss": 0.54558,
+   "val/cls_loss": 0.3903,
+   "val/dfl_loss": 0.99025,
+   "lr/pg0": 3.78249e-05,
+   "lr/pg1": 3.78249e-05,
+   "lr/pg2": 3.78249e-05
+  },
+  {
+   "epoch": 11.0,
+   "time": 13402.6,
+   "train/box_loss": 0.52104,
+   "train/cls_loss": 0.37463,
+   "train/dfl_loss": 0.9861,
+   "metrics/precision(B)": 0.9597,
+   "metrics/recall(B)": 0.91689,
+   "metrics/mAP50(B)": 0.96273,
+   "metrics/mAP50-95(B)": 0.8274,
+   "val/box_loss": 0.54084,
+   "val/cls_loss": 0.38777,
+   "val/dfl_loss": 0.98697,
+   "lr/pg0": 2.27276e-05,
+   "lr/pg1": 2.27276e-05,
+   "lr/pg2": 2.27276e-05
+  },
+  {
+   "epoch": 12.0,
+   "time": 14534.6,
+   "train/box_loss": 0.51408,
+   "train/cls_loss": 0.37,
+   "train/dfl_loss": 0.98224,
+   "metrics/precision(B)": 0.96215,
+   "metrics/recall(B)": 0.91457,
+   "metrics/mAP50(B)": 0.96282,
+   "metrics/mAP50-95(B)": 0.82845,
+   "val/box_loss": 0.53743,
+   "val/cls_loss": 0.38526,
+   "val/dfl_loss": 0.98505,
+   "lr/pg0": 1.3237e-05,
+   "lr/pg1": 1.3237e-05,
+   "lr/pg2": 1.3237e-05
+  }
+ ],
+ "leak": {
+  "threshold": 0.93,
+  "train_crops": 34026,
+  "val": {
+   "crops": 8203,
+   "quantiles": {
+    "0.5": 0.842,
+    "0.9": 0.919,
+    "0.99": 0.964,
+    "0.999": 0.993
+   },
+   "at_or_above": {
+    "0.9": 1492,
+    "0.93": 532,
+    "0.95": 189,
+    "0.97": 56
+   },
+   "nearest_same_class": 4749
+  },
+  "test": {
+   "crops": 3044,
+   "quantiles": {
+    "0.5": 0.84,
+    "0.9": 0.917,
+    "0.99": 0.962,
+    "0.999": 0.99
+   },
+   "at_or_above": {
+    "0.9": 558,
+    "0.93": 180,
+    "0.95": 64,
+    "0.97": 18
+   },
+   "nearest_same_class": 1703
+  },
+  "flagged_train_images": 478
+ },
+ "errors": {
+  "point": {
+   "det": 0.15,
+   "cls": 0.2
+  },
+  "totals": {
+   "identified": 2593,
+   "wrong_type": 44,
+   "missed": 242
+  },
+  "worst_types": [
+   {
+    "type": "Su24",
+    "aircraft": 53,
+    "identified": 30,
+    "wrong_type": 0,
+    "missed": 23,
+    "recall": 0.566,
+    "precision": 0.909
+   },
+   {
+    "type": "FCK1",
+    "aircraft": 13,
+    "identified": 8,
+    "wrong_type": 3,
+    "missed": 2,
+    "recall": 0.615,
+    "precision": 0.889
+   },
+   {
+    "type": "JF17",
+    "aircraft": 16,
+    "identified": 11,
+    "wrong_type": 2,
+    "missed": 3,
+    "recall": 0.688,
+    "precision": 1.0
+   },
+   {
+    "type": "C390",
+    "aircraft": 12,
+    "identified": 9,
+    "wrong_type": 1,
+    "missed": 2,
+    "recall": 0.75,
+    "precision": 0.9
+   },
+   {
+    "type": "EF2000",
+    "aircraft": 55,
+    "identified": 42,
+    "wrong_type": 2,
+    "missed": 11,
+    "recall": 0.764,
+    "precision": 1.0
+   },
+   {
+    "type": "Mig29",
+    "aircraft": 17,
+    "identified": 13,
+    "wrong_type": 2,
+    "missed": 2,
+    "recall": 0.765,
+    "precision": 0.929
+   },
+   {
+    "type": "Mi8",
+    "aircraft": 26,
+    "identified": 20,
+    "wrong_type": 1,
+    "missed": 5,
+    "recall": 0.769,
+    "precision": 1.0
+   },
+   {
+    "type": "SR71",
+    "aircraft": 13,
+    "identified": 10,
+    "wrong_type": 0,
+    "missed": 3,
+    "recall": 0.769,
+    "precision": 0.833
+   },
+   {
+    "type": "XB70",
+    "aircraft": 14,
+    "identified": 11,
+    "wrong_type": 0,
+    "missed": 3,
+    "recall": 0.786,
+    "precision": 0.786
+   },
+   {
+    "type": "J20",
+    "aircraft": 52,
+    "identified": 41,
+    "wrong_type": 0,
+    "missed": 11,
+    "recall": 0.788,
+    "precision": 0.932
+   },
+   {
+    "type": "AG600",
+    "aircraft": 19,
+    "identified": 15,
+    "wrong_type": 1,
+    "missed": 3,
+    "recall": 0.789,
+    "precision": 0.938
+   },
+   {
+    "type": "J10",
+    "aircraft": 60,
+    "identified": 48,
+    "wrong_type": 1,
+    "missed": 11,
+    "recall": 0.8,
+    "precision": 0.941
+   }
+  ],
+  "top_confusions": [
+   {
+    "true": "FCK1",
+    "predicted": "T50",
+    "count": 2
+   },
+   {
+    "true": "F35",
+    "predicted": "F22",
+    "count": 2
+   },
+   {
+    "true": "Mig29",
+    "predicted": "Su34",
+    "count": 2
+   },
+   {
+    "true": "JF17",
+    "predicted": "Tejas",
+    "count": 2
+   },
+   {
+    "true": "Mi24",
+    "predicted": "Su25",
+    "count": 1
+   },
+   {
+    "true": "AG600",
+    "predicted": "Be200",
+    "count": 1
+   },
+   {
+    "true": "Mi28",
+    "predicted": "AH64",
+    "count": 1
+   },
+   {
+    "true": "EMB314",
+    "predicted": "F4",
+    "count": 1
+   },
+   {
+    "true": "FCK1",
+    "predicted": "A10",
+    "count": 1
+   },
+   {
+    "true": "Tu160",
+    "predicted": "V22",
+    "count": 1
+   },
+   {
+    "true": "F35",
+    "predicted": "J10",
+    "count": 1
+   },
+   {
+    "true": "EF2000",
+    "predicted": "Rafale",
+    "count": 1
+   },
+   {
+    "true": "C130",
+    "predicted": "An22",
+    "count": 1
+   },
+   {
+    "true": "J10",
+    "predicted": "EMB314",
+    "count": 1
+   },
+   {
+    "true": "MQ9",
+    "predicted": "A10",
+    "count": 1
+   },
+   {
+    "true": "C17",
+    "predicted": "A400M",
+    "count": 1
+   },
+   {
+    "true": "Y20",
+    "predicted": "C17",
+    "count": 1
+   },
+   {
+    "true": "F4",
+    "predicted": "F22",
+    "count": 1
+   },
+   {
+    "true": "J36",
+    "predicted": "J20",
+    "count": 1
+   },
+   {
+    "true": "AH64",
+    "predicted": "Mi24",
+    "count": 1
+   }
+  ],
+  "recall_by_size_quintile": [
+   {
+    "px_area": "143-9485",
+    "aircraft": 576,
+    "recall": 0.809
+   },
+   {
+    "px_area": "9485-34666",
+    "aircraft": 576,
+    "recall": 0.931
+   },
+   {
+    "px_area": "34666-113954",
+    "aircraft": 575,
+    "recall": 0.937
+   },
+   {
+    "px_area": "113954-381461",
+    "aircraft": 576,
+    "recall": 0.927
+   },
+   {
+    "px_area": "381461-19961856",
+    "aircraft": 576,
+    "recall": 0.899
+   }
+  ]
+ },
+ "class_counts_train": {
+  "A10": 604,
+  "A400M": 391,
+  "AG600": 223,
+  "AH64": 446,
+  "AirbusA320": 195,
+  "AirbusA330": 130,
+  "AirbusA340": 124,
+  "AirbusA350": 165,
+  "AirbusA380": 139,
+  "AKINCI": 116,
+  "An124": 191,
+  "An22": 95,
+  "An225": 88,
+  "An72": 146,
+  "AV8B": 339,
+  "B1": 515,
+  "B2": 440,
+  "B21": 67,
+  "B52": 466,
+  "Be200": 230,
+  "Boeing737": 290,
+  "Boeing747": 157,
+  "Boeing757": 99,
+  "Boeing767": 125,
+  "Boeing777": 130,
+  "Boeing787": 144,
+  "C1": 195,
+  "C130": 1232,
+  "C17": 589,
+  "C2": 575,
+  "C390": 158,
+  "C5": 313,
+  "CH47": 286,
+  "CH53": 102,
+  "CL415": 324,
+  "E2": 356,
+  "E7": 169,
+  "EF2000": 650,
+  "EMB314": 242,
+  "F117": 278,
+  "F14": 416,
+  "F15": 1202,
+  "F16": 1565,
+  "F18": 1430,
+  "F2": 146,
+  "F22": 585,
+  "F35": 1209,
+  "F4": 527,
+  "FCK1": 91,
+  "H6": 386,
+  "Il76": 244,
+  "J10": 565,
+  "J20": 706,
+  "J35": 117,
+  "J36": 91,
+  "J50": 49,
+  "JAS39": 477,
+  "JF17": 220,
+  "JH7": 225,
+  "Ka27": 132,
+  "Ka52": 223,
+  "KAAN": 75,
+  "KC135": 339,
+  "KF21": 102,
+  "KIZILELMA": 67,
+  "KJ600": 95,
+  "Mi24": 295,
+  "Mi26": 111,
+  "Mi28": 178,
+  "Mi8": 238,
+  "Mig29": 332,
+  "Mig31": 390,
+  "Mirage2000": 365,
+  "MQ20": 20,
+  "MQ25": 77,
+  "MQ28": 54,
+  "MQ35": 64,
+  "MQ9": 294,
+  "NH90": 92,
+  "P3": 422,
+  "Rafale": 632,
+  "RQ4": 228,
+  "SR71": 203,
+  "Su24": 395,
+  "Su25": 376,
+  "Su34": 418,
+  "Su47": 96,
+  "Su57": 355,
+  "T50": 235,
+  "TB001": 94,
+  "TB2": 286,
+  "Tejas": 185,
+  "Tornado": 363,
+  "Tu160": 353,
+  "Tu22M": 380,
+  "Tu95": 400,
+  "U2": 257,
+  "UH60": 308,
+  "US2": 508,
+  "V22": 710,
+  "V280": 45,
+  "Vulcan": 294,
+  "WZ10": 28,
+  "WZ7": 153,
+  "WZ9": 18,
+  "X29": 61,
+  "X32": 77,
+  "XB70": 131,
+  "XQ58": 58,
+  "Y20": 292,
+  "YF23": 103,
+  "Z10": 129,
+  "Z19": 91,
+  "Z21": 24
+ },
+ "class_balance": {
+  "min": 18,
+  "median": 226,
+  "max": 1565,
+  "ratio": 86.9
+ },
+ "box_side_px_val_sample": {
+  "n": 2146,
+  "q10": 64,
+  "q25": 108,
+  "q50": 235,
+  "q75": 493,
+  "q90": 873
+ },
+ "qualitative": [
+  {
+   "file": "f6ad1f399ae1a97cff4038bfc3d108e3.jpg",
+   "case": "Correct",
+   "true": [
+    "B1"
+   ],
+   "predicted": [
+    "B1"
+   ]
+  },
+  {
+   "file": "ff7ace4ae403c6e6b44334ee7f01a976.jpg",
+   "case": "Correct",
+   "true": [
+    "Mirage2000",
+    "Mirage2000"
+   ],
+   "predicted": [
+    "Mirage2000",
+    "Mirage2000"
+   ]
+  },
+  {
+   "file": "f2a2ae7f2714f1943b39b0d13287ecd5.jpg",
+   "case": "Correct, several aircraft",
+   "true": [
+    "EF2000",
+    "EF2000",
+    "EF2000",
+    "EF2000"
+   ],
+   "predicted": [
+    "EF2000",
+    "EF2000",
+    "EF2000",
+    "EF2000"
+   ]
+  },
+  {
+   "file": "f9cdfbd4c1f68f6fccee11ab93242410.jpg",
+   "case": "Correct, several aircraft",
+   "true": [
+    "Su25",
+    "Mig29",
+    "Mig29"
+   ],
+   "predicted": [
+    "Mig29",
+    "Mig29",
+    "Su25"
+   ]
+  },
+  {
+   "file": "ff3f49647795d2298188df536bc618fa.jpg",
+   "case": "Missed: small aircraft",
+   "true": [
+    "J20",
+    "J20"
+   ],
+   "predicted": [
+    "J20"
+   ]
+  },
+  {
+   "file": "f31ec6705c27e98c716ce6c68d44ca76.jpg",
+   "case": "Missed: small aircraft",
+   "true": [
+    "F18",
+    "F18",
+    "F18"
+   ],
+   "predicted": [
+    "F18"
+   ]
+  },
+  {
+   "file": "fe4286f8581f02dee4bad3a1084450d4.jpg",
+   "case": "Wrong type",
+   "true": [
+    "C390"
+   ],
+   "predicted": [
+    "C2"
+   ]
+  },
+  {
+   "file": "fe453f429beecf010cb6bd9609c77d06.jpg",
+   "case": "Missed or box too loose",
+   "true": [
+    "F18",
+    "F18",
+    "F18"
+   ],
+   "predicted": [
+    "F18",
+    "F18"
+   ]
+  }
+ ],
+ "qualitative_pool": {
+  "ok_single": 1146,
+  "miss_other": 90,
+  "miss_small": 65,
+  "ok_multi": 155,
+  "wrong_type": 34
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "finder": "D:\\ML-UQU\\military\\runs\\find_s960\\weights\\best.pt",
+ "finder_sha256": "abab530dfaf7515aea7f3613be5fedfcf95a641f8e90fa6f8910054561a83f4a",
+ "namer": "D:\\ML-UQU\\military\\runs\\namer_vitb336\\best.pt",
+ "namer_sha256": "415d0e667b6b2157c71fe8babaa538c1e740ab6ed1799b83194c2123ba24aaf1",
+ "margins": [
+  0,
+  0.06,
+  0.15
+ ],
+ "points": {
+  "main (det .15, cls .2)": [
+   0.15,
+   0.2
+  ],
+  "high precision (det .40, cls .2)": [
+   0.4,
+   0.2
+  ],
+  "max recall (det .05, cls 0)": [
+   0.05,
+   0
+  ]
+ },
+ "baseline_cutoffs": [
+  0.3,
+  0.5
+ ],
+ "rule": "correct type and IoU >= .5, one-to-one, highest score first",
+ "chosen_on": "validation only (sweep_two_stage_val.json)"
+}

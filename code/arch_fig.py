@@ -1,0 +1,15 @@
+import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+fig, ax = plt.subplots(figsize=(13, 3.9)); ax.axis('off'); ax.set_xlim(0, 13); ax.set_ylim(0.2, 4.1)
+def box(x, y, w, h, text, c, fs=10.5): ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.05', fc=c, ec='#173a5e', lw=1.4)); ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=fs)
+def arrow(a, b): ax.annotate('', (b, 2.2), (a, 2.2), arrowprops=dict(arrowstyle='->', lw=1.8, color='#173a5e'))
+box(.05, 1.5, 1.35, 1.4, 'Photo\nletterboxed\nto 960 px', '#eef3f8')
+box(1.8, 1.05, 2.9, 2.3, 'STAGE 1: FINDER\nYOLO11s CNN, 1 class\nC3k2 + SPPF + C2PSA backbone\nPAN neck, 3 detect heads\n(strides 8 / 16 / 32), SiLU\n9.4 M parameters', '#d6e6f5')
+box(5.1, 1.5, 1.5, 1.4, 'Boxes\nNMS IoU 0.6\nscore >= 0.15', '#eef3f8')
+box(7.0, 1.5, 1.6, 1.4, 'Crop each box\n3 margins x flip\n336 x 336', '#eef3f8')
+box(9.0, 1.05, 2.5, 2.3, 'STAGE 2: NAMER\nDINOv2 ViT-B/14\n12 transformer blocks\n[CLS] + mean patch\nlinear 1536 -> 114\n86.6 M parameters', '#d6e6f5')
+box(11.9, 1.5, 1.05, 1.4, 'softmax,\nmean of\n6 views\n>= 0.20', '#eef3f8')
+for a, b in ((1.45, 1.75), (4.75, 5.05), (6.65, 6.95), (8.65, 8.95), (11.55, 11.85)): arrow(a, b)
+ax.text(3.25, 3.65, 'loss: CIoU + DFL (box) + BCE (class)', ha='center', fontsize=10); ax.text(10.25, 3.65, 'loss: cross-entropy, label smoothing 0.1', ha='center', fontsize=10)
+ax.text(6.5, .5, 'Output per aircraft: box, type (1 of 114), score = finder confidence x namer probability', ha='center', fontsize=11, style='italic')
+fig.tight_layout(pad=.2); fig.savefig('report_assets/architecture.png', dpi=170)

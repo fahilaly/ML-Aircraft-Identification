@@ -1,0 +1,31 @@
+{
+  "revision": "0cb9ddd0c66336d1eef068b3a4c8ca0728349f8b",
+  "accepted_images": 25282,
+  "quarantined_images": 104,
+  "dimension_mismatches": 3,
+  "source_exact_duplicate_groups": 1,
+  "source_similarity_pairs": 160,
+  "similarity_excluded_images": 101,
+  "exact_duplicate_groups": 0,
+  "near_duplicate_candidates": 0,
+  "audit_seconds": 8.69,
+  "splits": {
+    "train": {
+      "images": 18927,
+      "boxes": 34047,
+      "classes": 114
+    },
+    "val": {
+      "images": 4661,
+      "boxes": 8206,
+      "classes": 114
+    },
+    "test": {
+      "images": 1694,
+      "boxes": 3045,
+      "classes": 112
+    }
+  },
+  "test_set_used_for_model_evaluation": false,
+  "status": "ready_for_experiments"
+}

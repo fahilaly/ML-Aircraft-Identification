@@ -1,0 +1,250 @@
+{
+ "point": {
+  "det": 0.15,
+  "cls": 0.2
+ },
+ "totals": {
+  "identified": 2593,
+  "wrong_type": 44,
+  "missed": 242
+ },
+ "worst_types": [
+  {
+   "type": "Su24",
+   "aircraft": 53,
+   "identified": 30,
+   "wrong_type": 0,
+   "missed": 23,
+   "recall": 0.566,
+   "precision": 0.909
+  },
+  {
+   "type": "FCK1",
+   "aircraft": 13,
+   "identified": 8,
+   "wrong_type": 3,
+   "missed": 2,
+   "recall": 0.615,
+   "precision": 0.889
+  },
+  {
+   "type": "JF17",
+   "aircraft": 16,
+   "identified": 11,
+   "wrong_type": 2,
+   "missed": 3,
+   "recall": 0.688,
+   "precision": 1.0
+  },
+  {
+   "type": "C390",
+   "aircraft": 12,
+   "identified": 9,
+   "wrong_type": 1,
+   "missed": 2,
+   "recall": 0.75,
+   "precision": 0.9
+  },
+  {
+   "type": "EF2000",
+   "aircraft": 55,
+   "identified": 42,
+   "wrong_type": 2,
+   "missed": 11,
+   "recall": 0.764,
+   "precision": 1.0
+  },
+  {
+   "type": "Mig29",
+   "aircraft": 17,
+   "identified": 13,
+   "wrong_type": 2,
+   "missed": 2,
+   "recall": 0.765,
+   "precision": 0.929
+  },
+  {
+   "type": "Mi8",
+   "aircraft": 26,
+   "identified": 20,
+   "wrong_type": 1,
+   "missed": 5,
+   "recall": 0.769,
+   "precision": 1.0
+  },
+  {
+   "type": "SR71",
+   "aircraft": 13,
+   "identified": 10,
+   "wrong_type": 0,
+   "missed": 3,
+   "recall": 0.769,
+   "precision": 0.833
+  },
+  {
+   "type": "XB70",
+   "aircraft": 14,
+   "identified": 11,
+   "wrong_type": 0,
+   "missed": 3,
+   "recall": 0.786,
+   "precision": 0.786
+  },
+  {
+   "type": "J20",
+   "aircraft": 52,
+   "identified": 41,
+   "wrong_type": 0,
+   "missed": 11,
+   "recall": 0.788,
+   "precision": 0.932
+  },
+  {
+   "type": "AG600",
+   "aircraft": 19,
+   "identified": 15,
+   "wrong_type": 1,
+   "missed": 3,
+   "recall": 0.789,
+   "precision": 0.938
+  },
+  {
+   "type": "J10",
+   "aircraft": 60,
+   "identified": 48,
+   "wrong_type": 1,
+   "missed": 11,
+   "recall": 0.8,
+   "precision": 0.941
+  }
+ ],
+ "top_confusions": [
+  {
+   "true": "FCK1",
+   "predicted": "T50",
+   "count": 2
+  },
+  {
+   "true": "F35",
+   "predicted": "F22",
+   "count": 2
+  },
+  {
+   "true": "Mig29",
+   "predicted": "Su34",
+   "count": 2
+  },
+  {
+   "true": "JF17",
+   "predicted": "Tejas",
+   "count": 2
+  },
+  {
+   "true": "Mi24",
+   "predicted": "Su25",
+   "count": 1
+  },
+  {
+   "true": "AG600",
+   "predicted": "Be200",
+   "count": 1
+  },
+  {
+   "true": "Mi28",
+   "predicted": "AH64",
+   "count": 1
+  },
+  {
+   "true": "EMB314",
+   "predicted": "F4",
+   "count": 1
+  },
+  {
+   "true": "FCK1",
+   "predicted": "A10",
+   "count": 1
+  },
+  {
+   "true": "Tu160",
+   "predicted": "V22",
+   "count": 1
+  },
+  {
+   "true": "F35",
+   "predicted": "J10",
+   "count": 1
+  },
+  {
+   "true": "EF2000",
+   "predicted": "Rafale",
+   "count": 1
+  },
+  {
+   "true": "C130",
+   "predicted": "An22",
+   "count": 1
+  },
+  {
+   "true": "J10",
+   "predicted": "EMB314",
+   "count": 1
+  },
+  {
+   "true": "MQ9",
+   "predicted": "A10",
+   "count": 1
+  },
+  {
+   "true": "C17",
+   "predicted": "A400M",
+   "count": 1
+  },
+  {
+   "true": "Y20",
+   "predicted": "C17",
+   "count": 1
+  },
+  {
+   "true": "F4",
+   "predicted": "F22",
+   "count": 1
+  },
+  {
+   "true": "J36",
+   "predicted": "J20",
+   "count": 1
+  },
+  {
+   "true": "AH64",
+   "predicted": "Mi24",
+   "count": 1
+  }
+ ],
+ "recall_by_size_quintile": [
+  {
+   "px_area": "143-9485",
+   "aircraft": 576,
+   "recall": 0.809
+  },
+  {
+   "px_area": "9485-34666",
+   "aircraft": 576,
+   "recall": 0.931
+  },
+  {
+   "px_area": "34666-113954",
+   "aircraft": 575,
+   "recall": 0.937
+  },
+  {
+   "px_area": "113954-381461",
+   "aircraft": 576,
+   "recall": 0.927
+  },
+  {
+   "px_area": "381461-19961856",
+   "aircraft": 576,
+   "recall": 0.899
+  }
+ ]
+}

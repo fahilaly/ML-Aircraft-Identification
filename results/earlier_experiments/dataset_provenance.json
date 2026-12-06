@@ -1,0 +1,12 @@
+{
+  "original_source": "https://www.kaggle.com/datasets/a2015003713/militaryaircraftdetectiondataset",
+  "download_source": "https://huggingface.co/datasets/a2015003713/military-aircraft-detection-dataset",
+  "revision": "0cb9ddd0c66336d1eef068b3a4c8ca0728349f8b",
+  "annotation_sha256": {
+    "train": "1677dcb9c2422b311e75e1576b524d67be08fdd6ce9114b4df1517fd9a5e8893",
+    "val": "c264cda84a26dde0ec6131182030f447694224d468b3dd5c2093db0f24db4b5c",
+    "test": "2f3d8de5c526e2f66f49882c3a31c294961939766880e963220de9a14168951f"
+  },
+  "license": "No license declaration found in the mirror card, files, or COCO metadata. Original usage conditions remain unverified.",
+  "redistribution": "Images are local only; do not include dataset images in the Git repository or submission archive."
+}

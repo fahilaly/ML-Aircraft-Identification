@@ -1,0 +1,150 @@
+{
+ "weights": "runs/development_yolo11s_long100_640_seed42/weights/best.pt",
+ "split": "test",
+ "sweep": {
+  "0.05": {
+   "military": {
+    "correct": 1961,
+    "annotated": 2879,
+    "emitted": 4971,
+    "located": 2671,
+    "recall": 0.6811,
+    "precision": 0.3945
+   },
+   "civilian": {
+    "correct": 83,
+    "annotated": 166,
+    "emitted": 375,
+    "located": 151,
+    "recall": 0.5,
+    "precision": 0.2213
+   }
+  },
+  "0.1": {
+   "military": {
+    "correct": 1904,
+    "annotated": 2879,
+    "emitted": 4228,
+    "located": 2607,
+    "recall": 0.6613,
+    "precision": 0.4503
+   },
+   "civilian": {
+    "correct": 78,
+    "annotated": 166,
+    "emitted": 312,
+    "located": 149,
+    "recall": 0.4699,
+    "precision": 0.25
+   }
+  },
+  "0.15": {
+   "military": {
+    "correct": 1840,
+    "annotated": 2879,
+    "emitted": 3675,
+    "located": 2508,
+    "recall": 0.6391,
+    "precision": 0.5007
+   },
+   "civilian": {
+    "correct": 72,
+    "annotated": 166,
+    "emitted": 247,
+    "located": 144,
+    "recall": 0.4337,
+    "precision": 0.2915
+   }
+  },
+  "0.2": {
+   "military": {
+    "correct": 1768,
+    "annotated": 2879,
+    "emitted": 3260,
+    "located": 2423,
+    "recall": 0.6141,
+    "precision": 0.5423
+   },
+   "civilian": {
+    "correct": 63,
+    "annotated": 166,
+    "emitted": 205,
+    "located": 136,
+    "recall": 0.3795,
+    "precision": 0.3073
+   }
+  },
+  "0.25": {
+   "military": {
+    "correct": 1712,
+    "annotated": 2879,
+    "emitted": 2927,
+    "located": 2319,
+    "recall": 0.5947,
+    "precision": 0.5849
+   },
+   "civilian": {
+    "correct": 59,
+    "annotated": 166,
+    "emitted": 181,
+    "located": 127,
+    "recall": 0.3554,
+    "precision": 0.326
+   }
+  },
+  "0.3": {
+   "military": {
+    "correct": 1659,
+    "annotated": 2879,
+    "emitted": 2690,
+    "located": 2222,
+    "recall": 0.5762,
+    "precision": 0.6167
+   },
+   "civilian": {
+    "correct": 49,
+    "annotated": 166,
+    "emitted": 154,
+    "located": 116,
+    "recall": 0.2952,
+    "precision": 0.3182
+   }
+  },
+  "0.4": {
+   "military": {
+    "correct": 1569,
+    "annotated": 2879,
+    "emitted": 2270,
+    "located": 2004,
+    "recall": 0.545,
+    "precision": 0.6912
+   },
+   "civilian": {
+    "correct": 38,
+    "annotated": 166,
+    "emitted": 98,
+    "located": 85,
+    "recall": 0.2289,
+    "precision": 0.3878
+   }
+  },
+  "0.5": {
+   "military": {
+    "correct": 1465,
+    "annotated": 2879,
+    "emitted": 1930,
+    "located": 1774,
+    "recall": 0.5089,
+    "precision": 0.7591
+   },
+   "civilian": {
+    "correct": 29,
+    "annotated": 166,
+    "emitted": 70,
+    "located": 64,
+    "recall": 0.1747,
+    "precision": 0.4143
+   }
+  }
+ }
+}

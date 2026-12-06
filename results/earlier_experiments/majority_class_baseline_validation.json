@@ -1,0 +1,22 @@
+{
+  "model": "Constant normalized bounding box with the majority training aircraft class",
+  "majority_class_id": 28,
+  "majority_class": "F16",
+  "predicted_xyxy_normalized": [
+    0.3495052083333333,
+    0.36845804498269896,
+    0.6617284926406014,
+    0.6023688271604939
+  ],
+  "training_images": 18927,
+  "validation_images": 4661,
+  "validation_objects": 8206,
+  "metrics": {
+    "precision_macro": 1.5055876120251282e-05,
+    "recall_macro": 0.00018322568824149146,
+    "mAP50": 6.654057599499006e-07,
+    "mAP50_95": 7.330643008258081e-08
+  },
+  "test_set_used": false,
+  "limitations": "One fixed box and one class per image. Equal confidence scores produce a deterministic tied-score ordering. This is a simple lower-bound reference, not a deployable detector."
+}

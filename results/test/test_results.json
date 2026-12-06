@@ -1,0 +1,231 @@
+{
+ "frozen": {
+  "finder": "D:\\ML-UQU\\military\\runs\\find_s960\\weights\\best.pt",
+  "finder_sha256": "abab530dfaf7515aea7f3613be5fedfcf95a641f8e90fa6f8910054561a83f4a",
+  "namer": "D:\\ML-UQU\\military\\runs\\namer_vitb336\\best.pt",
+  "namer_sha256": "415d0e667b6b2157c71fe8babaa538c1e740ab6ed1799b83194c2123ba24aaf1",
+  "margins": [
+   0,
+   0.06,
+   0.15
+  ],
+  "points": {
+   "main (det .15, cls .2)": [
+    0.15,
+    0.2
+   ],
+   "high precision (det .40, cls .2)": [
+    0.4,
+    0.2
+   ],
+   "max recall (det .05, cls 0)": [
+    0.05,
+    0
+   ]
+  },
+  "baseline_cutoffs": [
+   0.3,
+   0.5
+  ],
+  "rule": "correct type and IoU >= .5, one-to-one, highest score first",
+  "chosen_on": "validation only (sweep_two_stage_val.json)"
+ },
+ "n_images": {
+  "all": 1694,
+  "no_near_twin": 1562
+ },
+ "two_stage": {
+  "main (det .15, cls .2)": {
+   "all": {
+    "military": {
+     "correct": 2593,
+     "annotated": 2879,
+     "emitted": 2839,
+     "located": 2637,
+     "recall": 0.9007,
+     "precision": 0.9133
+    },
+    "civilian": {
+     "correct": 133,
+     "annotated": 166,
+     "emitted": 162,
+     "located": 152,
+     "recall": 0.8012,
+     "precision": 0.821
+    }
+   },
+   "no_near_twin": {
+    "military": {
+     "correct": 2302,
+     "annotated": 2580,
+     "emitted": 2543,
+     "located": 2345,
+     "recall": 0.8922,
+     "precision": 0.9052
+    },
+    "civilian": {
+     "correct": 122,
+     "annotated": 151,
+     "emitted": 149,
+     "located": 139,
+     "recall": 0.8079,
+     "precision": 0.8188
+    }
+   }
+  },
+  "high precision (det .40, cls .2)": {
+   "all": {
+    "military": {
+     "correct": 2532,
+     "annotated": 2879,
+     "emitted": 2662,
+     "located": 2572,
+     "recall": 0.8795,
+     "precision": 0.9512
+    },
+    "civilian": {
+     "correct": 132,
+     "annotated": 166,
+     "emitted": 154,
+     "located": 150,
+     "recall": 0.7952,
+     "precision": 0.8571
+    }
+   },
+   "no_near_twin": {
+    "military": {
+     "correct": 2241,
+     "annotated": 2580,
+     "emitted": 2369,
+     "located": 2280,
+     "recall": 0.8686,
+     "precision": 0.946
+    },
+    "civilian": {
+     "correct": 121,
+     "annotated": 151,
+     "emitted": 141,
+     "located": 137,
+     "recall": 0.8013,
+     "precision": 0.8582
+    }
+   }
+  },
+  "max recall (det .05, cls 0)": {
+   "all": {
+    "military": {
+     "correct": 2648,
+     "annotated": 2879,
+     "emitted": 3599,
+     "located": 2728,
+     "recall": 0.9198,
+     "precision": 0.7358
+    },
+    "civilian": {
+     "correct": 135,
+     "annotated": 166,
+     "emitted": 195,
+     "located": 159,
+     "recall": 0.8133,
+     "precision": 0.6923
+    }
+   },
+   "no_near_twin": {
+    "military": {
+     "correct": 2356,
+     "annotated": 2580,
+     "emitted": 3286,
+     "located": 2433,
+     "recall": 0.9132,
+     "precision": 0.717
+    },
+    "civilian": {
+     "correct": 123,
+     "annotated": 151,
+     "emitted": 177,
+     "located": 145,
+     "recall": 0.8146,
+     "precision": 0.6949
+    }
+   }
+  }
+ },
+ "baseline": {
+  "cutoff 0.3": {
+   "all": {
+    "military": {
+     "correct": 1659,
+     "annotated": 2879,
+     "emitted": 2690,
+     "located": 2222,
+     "recall": 0.5762,
+     "precision": 0.6167
+    },
+    "civilian": {
+     "correct": 49,
+     "annotated": 166,
+     "emitted": 154,
+     "located": 116,
+     "recall": 0.2952,
+     "precision": 0.3182
+    }
+   },
+   "no_near_twin": {
+    "military": {
+     "correct": 1446,
+     "annotated": 2580,
+     "emitted": 2364,
+     "located": 1948,
+     "recall": 0.5605,
+     "precision": 0.6117
+    },
+    "civilian": {
+     "correct": 43,
+     "annotated": 151,
+     "emitted": 140,
+     "located": 105,
+     "recall": 0.2848,
+     "precision": 0.3071
+    }
+   }
+  },
+  "cutoff 0.5": {
+   "all": {
+    "military": {
+     "correct": 1465,
+     "annotated": 2879,
+     "emitted": 1930,
+     "located": 1774,
+     "recall": 0.5089,
+     "precision": 0.7591
+    },
+    "civilian": {
+     "correct": 29,
+     "annotated": 166,
+     "emitted": 70,
+     "located": 64,
+     "recall": 0.1747,
+     "precision": 0.4143
+    }
+   },
+   "no_near_twin": {
+    "military": {
+     "correct": 1267,
+     "annotated": 2580,
+     "emitted": 1681,
+     "located": 1538,
+     "recall": 0.4911,
+     "precision": 0.7537
+    },
+    "civilian": {
+     "correct": 24,
+     "annotated": 151,
+     "emitted": 61,
+     "located": 55,
+     "recall": 0.1589,
+     "precision": 0.3934
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "images_decoded": 25282,
+  "exact_cross_split_duplicates": [],
+  "near_duplicate_candidates": [],
+  "note": "Perceptual similarity is a candidate check, not proof of duplicate content or a complete leakage audit."
+}

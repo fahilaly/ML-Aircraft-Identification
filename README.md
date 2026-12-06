@@ -1,0 +1,81 @@
+# AI4201 Group Project: Military Aircraft Detection and Type Identification (Track B)
+
+A two-stage system: a YOLO11s **finder** locates aircraft, and a DINOv2 ViT-B/14 **namer** names each one (103 military types and 11 civilian airliner families).
+
+| Test set (1,694 photos, 2,879 military aircraft) | Identified | Precision | mAP50 |
+|---|---|---|---|
+| Baseline: single-stage YOLO11s | 57.6% | 61.7% | 56.6% |
+| **Two-stage system (this project)** | **90.1%** | **91.3%** | **90.7%** |
+
+"Identified" means the type is correct and the box overlaps the labelled box with IoU of at least 0.50.
+
+## Links
+
+- Dataset (original page): https://www.kaggle.com/datasets/a2015003713/militaryaircraftdetectiondataset
+- Dataset (copy we downloaded): https://huggingface.co/datasets/a2015003713/military-aircraft-detection-dataset
+- Source code: https://github.com/fahilaly/ML-Aircraft-Identification
+- Trained models: see `MODEL.md`
+
+## What is in this folder
+
+| Item | Where |
+|---|---|
+| Final report (D7) | `AI4201_Project_Report.pdf` |
+| Source code | `code/` |
+| Dataset link, dataset card and preparation steps (D2) | `DATA.md` |
+| Saved models and how to get them | `MODEL.md` |
+| Results: tables, plots, sample predictions, logs | `results/` |
+| Team members and peer-assessment form (D9) | `team/` |
+| Python packages | `requirements.txt` |
+
+Presentation slides are submitted separately.
+
+## Setup
+
+1. Install Python 3.12 and a PyTorch build for your GPU (see `requirements.txt`). We used an AMD Radeon RX 7800 XT (16 GB) with PyTorch 2.9.1 + ROCm 7.2.1 on Windows 11. An NVIDIA GPU with the standard CUDA build of PyTorch also works. Inference runs on CPU, slowly.
+2. `pip install -r requirements.txt`
+3. Clone DINOv2 (`git clone https://github.com/facebookresearch/dinov2`) and download `dinov2_vitb14_pretrain.pth` from that repository's model table.
+4. Choose a working folder (we used `D:/ML-UQU/military`) and copy everything in `code/` and `code/shared/` into it.
+5. Edit the paths at the top of these files to match your machine:
+   - `mil_common.py`: `MIL` (working folder) and `G80` (folder holding `common.py` and `train_cls.py`; it can be the same folder).
+   - `train_cls.py` and `train_namer.py`: `REPO` (DINOv2 clone) and `WEIGHTS` (the `.pth` file).
+   - The GPU lock file path `D:/ML-UQU/gpu80/gpu.lock` in the training and evaluation scripts (any writable path).
+6. Get the dataset and the models as described in `DATA.md` and `MODEL.md`.
+
+## Run inference with the saved models
+
+Put `find_s960_best.pt` at `runs/find_s960/weights/best.pt` and `namer_vitb336_best.pt` at `runs/namer_vitb336/best.pt` inside the working folder. Then:
+
+```
+python mil_predict.py path\to\photo_or_folder
+```
+
+Annotated copies are written to `try_out/`, and the type, confidence and next two guesses for each aircraft are printed. For a point-and-click window, run `python mil_app.py` and choose a photo.
+
+## Reproduce the experiments
+
+Run from the working folder, in this order. All randomness uses seed 42.
+
+| Step | Command | Output |
+|---|---|---|
+| 1. Download and clean the dataset | `python prepare_dataset.py --mode full`, then `python finalize_dataset.py` | `dataset/` with `full_train.txt`, `full_val.txt`, `full_test.txt` |
+| 2. Baseline detector (YOLO11s, 114 classes, 640 px, 100 epochs) | `python train_detector.py --config development_yolo11s_long100_640_seed42.json` (file in `results/earlier_experiments/`; edit its paths) | `runs/development_yolo11s_long100_640_seed42/weights/best.pt` |
+| 3. One-class finder data | `python prep_find.py` | `find/` |
+| 4. Aircraft crops for the namer | `python prep_namer.py` | `namer/train`, `namer/val` |
+| 5. Leak check (threshold 0.93) and removal | `python mil_leak.py`, then `python exclude_find.py` | `leak.json` |
+| 6. Score the baseline on validation | `python eval_baseline.py` | `baseline_val.json` |
+| 7. Train the finder (960 px, 12 epochs) | `python train_find.py` | `runs/find_s960/` |
+| 8. Train the namer (336 px, 12 epochs) | `python train_namer.py 336 12 namer_vitb336` | `runs/namer_vitb336/` |
+| 9. Two-stage predictions on validation | `python mil_dev_cache.py runs/find_s960/weights/best.pt cache/two_stage_val.pkl runs/namer_vitb336/best.pt` | `cache/two_stage_val.pkl` |
+| 10. Choose thresholds on validation | `python mil_sweep.py cache/two_stage_val.pkl` | `sweep_two_stage_val.json` |
+| 11. Final test, once | `python eval_baseline.py <baseline best.pt> test --test`, then `python mil_final_test.py` | `results_test/` |
+| 12. Error analysis and report figures | `python mil_error_analysis.py`, `python mil_report_assets.py`, `python arch_fig.py` | `results_test/analysis/`, `report_assets/` |
+
+`run_all.ps1` runs steps 3 to 8 unattended on Windows and resumes after an interruption. Both training scripts save progress and continue from the last save point when restarted. `mil_final_test.py` writes the frozen settings and weight hashes first and refuses to run a second time.
+
+Approximate time on our GPU: baseline over 6 hours, finder 4 hours, namer 15 to 33 hours, validation and test scoring about 15 minutes each.
+
+## Notes
+
+- The dataset has no declared licence, so no dataset images are included except the small annotated examples inside the report figures.
+- The earlier exploratory runs (YOLO11n at 320 and 640 pixels, mosaic off, 100 epochs) are summarised in `results/earlier_experiments/comparison.md`.
