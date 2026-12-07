@@ -1,0 +1,10 @@
+{
+ "note": "Civil pipeline on the civil test subset after removing 4 test photographs later found to share a source with training photographs (crop-level similarity check, viewed by eye).",
+ "photos_removed": 4,
+ "correct": 138,
+ "annotated": 161,
+ "emitted": 173,
+ "recall": 0.857,
+ "precision": 0.798,
+ "full_subset": {"correct": 143, "annotated": 166, "emitted": 178, "recall": 0.861, "precision": 0.803}
+}

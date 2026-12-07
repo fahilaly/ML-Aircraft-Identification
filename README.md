@@ -48,6 +48,8 @@ Presentation slides are submitted separately.
    - `mil_common.py`: `MIL` (working folder) and `G80` (folder holding `common.py` and `train_cls.py`; it can be the same folder).
    - `train_cls.py` and `train_namer.py`: `REPO` (DINOv2 clone) and `WEIGHTS` (the `.pth` file).
    - The GPU lock file path `D:/ML-UQU/gpu80/gpu.lock` in the training and evaluation scripts (any writable path).
+   - Any other path that starts with `D:/ML-UQU/`. These are the folders on our machine. Search the `code/` folder for `D:/ML-UQU` and replace each one: `train_find.py`, `train_namer.py`, `mil_app.py`, `run_all.ps1`, `shared/common.py` and the scripts in `civilian/` have their own.
+   - The training and scoring scripts lock the GPU with a Windows-only call (`msvcrt`), so they run on Windows as written.
 6. Get the dataset and the models as described in `DATA.md` and `MODEL.md`.
 
 ## Try the demo
@@ -63,7 +65,7 @@ Pick the military or civil mode, choose any aircraft photo, and the app shows a 
 
 ## Run inference with the saved models
 
-Put `find_s960_best.pt` at `runs/find_s960/weights/best.pt` and `namer_vitb336_best.pt` at `runs/namer_vitb336/best.pt` inside the working folder. Then:
+Put `find_s960_best.pt` at `runs/find_s960/weights/best.pt` and `namer_vitb336_best.pt` at `runs/namer_vitb336/best.pt` inside the working folder. These two files are enough for `mil_predict.py`. The portable app in `demo/` needs no manual download and covers both the military and the civil models. Then:
 
 ```
 python mil_predict.py path\to\photo_or_folder
