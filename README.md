@@ -33,7 +33,7 @@ A two-stage system: a YOLO11s **finder** locates aircraft, and a DINOv2 ViT-B/14
 | Dataset link, dataset card and preparation steps (D2) | `DATA.md` |
 | Saved models and how to get them | `MODEL.md` |
 | Results: tables, plots, sample predictions, logs | `results/` |
-| Team record and peer-assessment form (D9) | `team/` |
+| Team record (D9) | `team/` |
 | Python packages | `requirements.txt` |
 
 Presentation slides are submitted separately.
